@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Mode</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <p class="eyebrow">Focus Mode</p>
+      <h1>Tab Lock</h1>
+      <p id="status" class="status">Loading your current lock state…</p>
+
+      <div id="locked-tabs-container"></div>
+
+      <div id="actions"></div>
+      <p class="hint">Tip: use <strong>⌘⇧Y</strong> on macOS to toggle focus mode quickly.</p>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
+

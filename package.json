@@ -1,0 +1,17 @@
+{
+  "name": "focus-mode-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension that limits how many tabs you can have open while you study.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MakarandPatare/focus-mode-extension"
+  },
+  "scripts": {
+    "check": "node --check background.js && node --check popup.js && node --check src/core/focusPolicy.js && node --check test/focusPolicy.test.js && node --check test/background.test.js",
+    "test": "node --test",
+    "zip": "mkdir -p dist && zip -r dist/focus-mode-extension.zip manifest.json background.js popup.html popup.css popup.js src/ icons/*.png LICENSE PRIVACY.md -x '*.DS_Store'"
+  }
+}

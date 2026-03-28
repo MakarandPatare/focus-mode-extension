@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Mode — Tab Lock",
+  "version": "1.0.0",
+  "description": "Set a maximum number of tabs while you study. Focus Mode blocks new tabs once you hit the limit.",
+  "homepage_url": "https://github.com/MakarandPatare/focus-mode-extension",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "incognito": "spanning",
+  "permissions": ["tabs", "storage"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Focus Mode",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "commands": {
+    "toggle-focus": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Toggle focus mode"
+    }
+  }
+}
